@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kraina Wosku</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="#home" id="brand-name"></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a id="nav-home" href="#home"></a>
+        <a id="nav-products" href="#products"></a>
+        <a id="nav-about" href="#about"></a>
+        <a id="nav-contact" href="#contact"></a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" aria-label="Language switch">
+          <button id="lang-pl" class="lang-btn" type="button" data-lang="pl">PL</button>
+          <button id="lang-en" class="lang-btn" type="button" data-lang="en">EN</button>
+        </div>
+        <button class="cart-button" id="cart-toggle" type="button" aria-label="Open cart">
+          <span id="cart-label"></span> <span id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-media">
+        <img id="hero-image" alt="Zdjęcie główne" />
+      </div>
+      <div class="container hero-content-wrap">
+        <div class="hero-content">
+          <p class="kicker" id="hero-kicker"></p>
+          <h1 id="hero-title"></h1>
+          <p id="hero-description"></p>
+          <a id="hero-cta" class="primary-btn" href="#products"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="container">
+        <h2 id="products-title"></h2>
+        <div class="category-filters" id="category-filters" aria-label="Kategorie produktów"></div>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="pagination" id="product-pagination" aria-label="Stronicowanie produktów"></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div>
+          <h2 id="about-title"></h2>
+          <p id="about-text"></p>
+          <ul id="about-points" class="about-points"></ul>
+        </div>
+        <div class="about-image-wrap">
+          <img id="about-image" alt="Zdjęcie właściciela marki" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-row">
+      <p id="footer-text"></p>
+      <div class="social-links">
+        <a id="instagram-link" target="_blank" rel="noreferrer noopener">Instagram</a>
+        <a id="facebook-link" target="_blank" rel="noreferrer noopener">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h3 id="cart-title"></h3>
+      <button id="cart-close" type="button" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-summary">
+      <p><span id="cart-total-label"></span>: <strong id="cart-total">0 zł</strong></p>
+      <button class="primary-btn" id="checkout-btn" type="button"></button>
+    </div>
+  </aside>
+
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
